@@ -1,0 +1,4 @@
+EB Garamond (Regular, Italic, Medium, SemiBold)
+Georg Duffner et Octavio Pardo.
+Licence : SIL Open Font License, version 1.1 (https://openfontlicense.org).
+Libre d'usage, d'intégration dans des PDF et de redistribution avec un logiciel.

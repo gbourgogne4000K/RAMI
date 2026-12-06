@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAMI, atelier de livres</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%232b3a55'/%3E%3Cpath d='M18 14h20a10 10 0 0 1 0 20h-6l14 16h-9L24 34h-0v16h-6z' fill='%23f6f1e8'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="barre">
+  <a class="marque" href="#/" title="Bibliothèque">
+    <span class="logo">R</span><span class="nom">RAMI</span><span class="sous">atelier de livres</span>
+  </a>
+  <nav class="fil" id="fil"></nav>
+  <div class="actions-barre">
+    <button class="btn discret" id="btn-sauver" type="button" title="Copie de sécurité de tous vos livres">Sauvegarder<span class="alerte-point" id="point-sauver" hidden></span></button>
+    <button class="btn discret" id="btn-reglages" type="button">Réglages</button>
+    <button class="btn discret" id="btn-quitter" type="button">Quitter</button>
+  </div>
+</header>
+<main id="vue"></main>
+<div id="toasts" aria-live="polite"></div>
+<div id="voile" hidden></div>
+<script src="/app.js"></script>
+</body>
+</html>

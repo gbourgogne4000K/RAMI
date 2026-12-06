@@ -1,0 +1,8 @@
+# Versions testées ensemble. Le paquet Windows embarque exactement celles-ci.
+fpdf2==2.8.9
+pillow==12.3.0
+pypdf==6.20.0
+pymupdf==1.28.2
+pyphen==0.18.1
+fonttools==4.66.1
+defusedxml==0.7.1

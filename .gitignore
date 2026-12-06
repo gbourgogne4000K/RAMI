@@ -1,0 +1,14 @@
+.venv/
+Livres/
+reglages.json
+rami.log
+__pycache__/
+*.pyc
+construction/
+dist/
+
+# Les polices font partie de l'outil (le dépôt ignore les .ttf ailleurs)
+!app/polices/*.ttf
+Sauvegardes/
+anciennes-versions/
+app-nouvelle/
